@@ -1,0 +1,8 @@
+{
+  "name": "2026-07-effect-utils-genie-bootstrap-closure",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "repro": "bun run repro.ts"
+  }
+}
