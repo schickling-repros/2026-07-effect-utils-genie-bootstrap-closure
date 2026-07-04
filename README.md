@@ -37,4 +37,4 @@ A strict Genie bootstrap preflight should reject this with an importer chain bef
 
 ## Related Issue
 
-Pending.
+https://github.com/overengineeringstudio/effect-utils/issues/884
